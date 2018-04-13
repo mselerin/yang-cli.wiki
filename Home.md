@@ -16,16 +16,16 @@ Parmi les apports de Yang, on peut citer :
 * i18n mis en place via @ngx-translate
 * Ligne de commande pour générer différents éléments (composant, directive, service, feature)
 
-#Structure d'un projet Yang
+# Structure d'un projet Yang
 La structure d'un projet généré par Yang repose sur une découpe en 3 modules principaux :
 
-##Core
+## Core
 Ce module n'est chargé qu'une seule fois et permet d'enregistrer les services et les modules utilisant la méthode forRoot().
 
-##Shared
+## Shared
 Ce module contient tous les composants réutilisables à travers l'application ainsi que tous les modules utilisés un peu partout (par exemple les modules PrimeNG). Il est inclus dans toutes les features.
 
-##Features
+## Features
 C'est un "super-module" qui contient toutes les "features" de l'application. Une feature correspondent à des blocs plus ou moins autonomes de l'application. Par exemple : le panneau d'administration, la gestion d'entités, le layout et le menu, etc.
 
 Les features sont "lazy-loaded", ce qui permet d'améliorer le temps de démarrage de l'application et de répartir le code généré dans plusieurs fichiers.
